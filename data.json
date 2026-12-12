@@ -1,0 +1,1367 @@
+{
+ "title": "Gurobi Token Board",
+ "generated_at": "2026-12-12T11:33:16+00:00",
+ "timezone": "Europe/Zurich",
+ "capacity": 3,
+ "public_mode": false,
+ "links": {
+  "project": "https://gitlab.empa.ch/chyi/gurobi-token-board",
+  "new_issue": "https://gitlab.empa.ch/chyi/gurobi-token-board/-/issues/new",
+  "template": "https://gitlab.empa.ch/chyi/gurobi-token-board/-/issues/new?issuable_template=might-run",
+  "issues": "https://gitlab.empa.ch/chyi/gurobi-token-board/-/issues",
+  "board": "https://bartonchentw.github.io/gurobi-token-board/"
+ },
+ "now": {
+  "in_use": 0,
+  "free": 3,
+  "over": false,
+  "running": []
+ },
+ "schedule": {
+  "book_days": 14,
+  "horizon_days": 92,
+  "days_ahead": [
+   {
+    "date": "2026-12-12",
+    "label": "Sat 12 Dec",
+    "free": 58
+   },
+   {
+    "date": "2026-12-13",
+    "label": "Sun 13 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-14",
+    "label": "Mon 14 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-15",
+    "label": "Tue 15 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-16",
+    "label": "Wed 16 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-17",
+    "label": "Thu 17 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-18",
+    "label": "Fri 18 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-19",
+    "label": "Sat 19 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-20",
+    "label": "Sun 20 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-21",
+    "label": "Mon 21 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-22",
+    "label": "Tue 22 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-23",
+    "label": "Wed 23 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-24",
+    "label": "Thu 24 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-25",
+    "label": "Fri 25 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-26",
+    "label": "Sat 26 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-27",
+    "label": "Sun 27 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-28",
+    "label": "Mon 28 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-29",
+    "label": "Tue 29 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-30",
+    "label": "Wed 30 Dec",
+    "free": 72
+   },
+   {
+    "date": "2026-12-31",
+    "label": "Thu 31 Dec",
+    "free": 72
+   },
+   {
+    "date": "2027-01-01",
+    "label": "Fri 1 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-02",
+    "label": "Sat 2 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-03",
+    "label": "Sun 3 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-04",
+    "label": "Mon 4 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-05",
+    "label": "Tue 5 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-06",
+    "label": "Wed 6 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-07",
+    "label": "Thu 7 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-08",
+    "label": "Fri 8 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-09",
+    "label": "Sat 9 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-10",
+    "label": "Sun 10 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-11",
+    "label": "Mon 11 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-12",
+    "label": "Tue 12 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-13",
+    "label": "Wed 13 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-14",
+    "label": "Thu 14 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-15",
+    "label": "Fri 15 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-16",
+    "label": "Sat 16 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-17",
+    "label": "Sun 17 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-18",
+    "label": "Mon 18 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-19",
+    "label": "Tue 19 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-20",
+    "label": "Wed 20 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-21",
+    "label": "Thu 21 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-22",
+    "label": "Fri 22 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-23",
+    "label": "Sat 23 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-24",
+    "label": "Sun 24 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-25",
+    "label": "Mon 25 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-26",
+    "label": "Tue 26 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-27",
+    "label": "Wed 27 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-28",
+    "label": "Thu 28 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-29",
+    "label": "Fri 29 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-30",
+    "label": "Sat 30 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-01-31",
+    "label": "Sun 31 Jan",
+    "free": 72
+   },
+   {
+    "date": "2027-02-01",
+    "label": "Mon 1 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-02",
+    "label": "Tue 2 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-03",
+    "label": "Wed 3 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-04",
+    "label": "Thu 4 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-05",
+    "label": "Fri 5 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-06",
+    "label": "Sat 6 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-07",
+    "label": "Sun 7 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-08",
+    "label": "Mon 8 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-09",
+    "label": "Tue 9 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-10",
+    "label": "Wed 10 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-11",
+    "label": "Thu 11 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-12",
+    "label": "Fri 12 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-13",
+    "label": "Sat 13 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-14",
+    "label": "Sun 14 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-15",
+    "label": "Mon 15 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-16",
+    "label": "Tue 16 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-17",
+    "label": "Wed 17 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-18",
+    "label": "Thu 18 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-19",
+    "label": "Fri 19 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-20",
+    "label": "Sat 20 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-21",
+    "label": "Sun 21 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-22",
+    "label": "Mon 22 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-23",
+    "label": "Tue 23 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-24",
+    "label": "Wed 24 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-25",
+    "label": "Thu 25 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-26",
+    "label": "Fri 26 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-27",
+    "label": "Sat 27 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-02-28",
+    "label": "Sun 28 Feb",
+    "free": 72
+   },
+   {
+    "date": "2027-03-01",
+    "label": "Mon 1 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-02",
+    "label": "Tue 2 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-03",
+    "label": "Wed 3 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-04",
+    "label": "Thu 4 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-05",
+    "label": "Fri 5 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-06",
+    "label": "Sat 6 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-07",
+    "label": "Sun 7 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-08",
+    "label": "Mon 8 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-09",
+    "label": "Tue 9 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-10",
+    "label": "Wed 10 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-11",
+    "label": "Thu 11 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-12",
+    "label": "Fri 12 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-13",
+    "label": "Sat 13 Mar",
+    "free": 72
+   },
+   {
+    "date": "2027-03-14",
+    "label": "Sun 14 Mar",
+    "free": 72
+   }
+  ],
+  "slots": [
+   {
+    "name": "morning",
+    "hours": "08–13"
+   },
+   {
+    "name": "afternoon",
+    "hours": "13–18"
+   },
+   {
+    "name": "night",
+    "hours": "18–08"
+   }
+  ],
+  "current": "2026-12-12/morning",
+  "days": [
+   {
+    "date": "2026-12-12",
+    "label": "Sat 12 Dec",
+    "today": true,
+    "weekend": true,
+    "cells": [
+     {
+      "key": "2026-12-12/morning",
+      "slot": "morning",
+      "label": "Sat 12 Dec morning",
+      "past": false,
+      "current": true,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-12/afternoon",
+      "slot": "afternoon",
+      "label": "Sat 12 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-12/night",
+      "slot": "night",
+      "label": "Sat 12 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "label": "Sun 13 Dec",
+    "today": false,
+    "weekend": true,
+    "cells": [
+     {
+      "key": "2026-12-13/morning",
+      "slot": "morning",
+      "label": "Sun 13 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-13/afternoon",
+      "slot": "afternoon",
+      "label": "Sun 13 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-13/night",
+      "slot": "night",
+      "label": "Sun 13 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "label": "Mon 14 Dec",
+    "today": false,
+    "weekend": false,
+    "cells": [
+     {
+      "key": "2026-12-14/morning",
+      "slot": "morning",
+      "label": "Mon 14 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-14/afternoon",
+      "slot": "afternoon",
+      "label": "Mon 14 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-14/night",
+      "slot": "night",
+      "label": "Mon 14 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "label": "Tue 15 Dec",
+    "today": false,
+    "weekend": false,
+    "cells": [
+     {
+      "key": "2026-12-15/morning",
+      "slot": "morning",
+      "label": "Tue 15 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-15/afternoon",
+      "slot": "afternoon",
+      "label": "Tue 15 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-15/night",
+      "slot": "night",
+      "label": "Tue 15 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "label": "Wed 16 Dec",
+    "today": false,
+    "weekend": false,
+    "cells": [
+     {
+      "key": "2026-12-16/morning",
+      "slot": "morning",
+      "label": "Wed 16 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-16/afternoon",
+      "slot": "afternoon",
+      "label": "Wed 16 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-16/night",
+      "slot": "night",
+      "label": "Wed 16 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "label": "Thu 17 Dec",
+    "today": false,
+    "weekend": false,
+    "cells": [
+     {
+      "key": "2026-12-17/morning",
+      "slot": "morning",
+      "label": "Thu 17 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-17/afternoon",
+      "slot": "afternoon",
+      "label": "Thu 17 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-17/night",
+      "slot": "night",
+      "label": "Thu 17 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "label": "Fri 18 Dec",
+    "today": false,
+    "weekend": false,
+    "cells": [
+     {
+      "key": "2026-12-18/morning",
+      "slot": "morning",
+      "label": "Fri 18 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-18/afternoon",
+      "slot": "afternoon",
+      "label": "Fri 18 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-18/night",
+      "slot": "night",
+      "label": "Fri 18 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-19",
+    "label": "Sat 19 Dec",
+    "today": false,
+    "weekend": true,
+    "cells": [
+     {
+      "key": "2026-12-19/morning",
+      "slot": "morning",
+      "label": "Sat 19 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-19/afternoon",
+      "slot": "afternoon",
+      "label": "Sat 19 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-19/night",
+      "slot": "night",
+      "label": "Sat 19 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-20",
+    "label": "Sun 20 Dec",
+    "today": false,
+    "weekend": true,
+    "cells": [
+     {
+      "key": "2026-12-20/morning",
+      "slot": "morning",
+      "label": "Sun 20 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-20/afternoon",
+      "slot": "afternoon",
+      "label": "Sun 20 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-20/night",
+      "slot": "night",
+      "label": "Sun 20 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "label": "Mon 21 Dec",
+    "today": false,
+    "weekend": false,
+    "cells": [
+     {
+      "key": "2026-12-21/morning",
+      "slot": "morning",
+      "label": "Mon 21 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-21/afternoon",
+      "slot": "afternoon",
+      "label": "Mon 21 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-21/night",
+      "slot": "night",
+      "label": "Mon 21 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "label": "Tue 22 Dec",
+    "today": false,
+    "weekend": false,
+    "cells": [
+     {
+      "key": "2026-12-22/morning",
+      "slot": "morning",
+      "label": "Tue 22 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-22/afternoon",
+      "slot": "afternoon",
+      "label": "Tue 22 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-22/night",
+      "slot": "night",
+      "label": "Tue 22 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "label": "Wed 23 Dec",
+    "today": false,
+    "weekend": false,
+    "cells": [
+     {
+      "key": "2026-12-23/morning",
+      "slot": "morning",
+      "label": "Wed 23 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-23/afternoon",
+      "slot": "afternoon",
+      "label": "Wed 23 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-23/night",
+      "slot": "night",
+      "label": "Wed 23 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "label": "Thu 24 Dec",
+    "today": false,
+    "weekend": false,
+    "cells": [
+     {
+      "key": "2026-12-24/morning",
+      "slot": "morning",
+      "label": "Thu 24 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-24/afternoon",
+      "slot": "afternoon",
+      "label": "Thu 24 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-24/night",
+      "slot": "night",
+      "label": "Thu 24 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   },
+   {
+    "date": "2026-12-25",
+    "label": "Fri 25 Dec",
+    "today": false,
+    "weekend": false,
+    "cells": [
+     {
+      "key": "2026-12-25/morning",
+      "slot": "morning",
+      "label": "Fri 25 Dec morning",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-25/afternoon",
+      "slot": "afternoon",
+      "label": "Fri 25 Dec afternoon",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     },
+     {
+      "key": "2026-12-25/night",
+      "slot": "night",
+      "label": "Fri 25 Dec night",
+      "past": false,
+      "current": false,
+      "running": 0,
+      "capacity": 3,
+      "booked": 0,
+      "demand": 0,
+      "need": 0,
+      "want": 0,
+      "users": 0,
+      "posts": [],
+      "running_posts": [],
+      "pencil": []
+     }
+    ]
+   }
+  ]
+ },
+ "bookings": [],
+ "budgets": [],
+ "invalid": [
+  {
+   "iid": 12,
+   "url": "https://gitlab.empa.ch/chyi/gurobi-token-board/-/work_items/12",
+   "who": "Gabriele Humbert",
+   "user": "gahu",
+   "project": "UnlockTES",
+   "task": "Optimal planning with seasonal storage",
+   "hours": null,
+   "created_at": "2026-11-10T11:23:31.918+01:00",
+   "title": "UnlockTES: Optimal planning with seasonal storage",
+   "errors": [
+    "That time was already over when you posted. Pick a slot in the future."
+   ]
+  }
+ ],
+ "usage": {
+  "days": 30,
+  "by_person": [
+   {
+    "name": "Yi-Chung Chen",
+    "token_hours": 20.0
+   }
+  ],
+  "by_project": [
+   {
+    "name": "Cdubi",
+    "token_hours": 20.0
+   }
+  ]
+ }
+}
