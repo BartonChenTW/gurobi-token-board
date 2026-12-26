@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T18:50:00+00:00",
+ "checked_at": "2026-12-26T19:00:00+00:00",
  "stale_minutes": 45,
  "ok": true,
  "server": "du-lic2-gurobi",
@@ -13,7 +13,7 @@
  ],
  "history": {
   "since": "2026-12-01T22:02:19+00:00",
-  "until": "2026-12-26T18:50:19+00:00",
+  "until": "2026-12-26T19:00:19+00:00",
   "sessions": [
    {
     "user": "obmi",
